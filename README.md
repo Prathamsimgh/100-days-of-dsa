@@ -94,3 +94,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [57](day-057/) | 2026-11-28 | Graphs | Network Delay Time | O(E log V) | O(V + E) |
 | [58](day-058/) | 2026-11-29 | Graphs | Pacific Atlantic Water Flow | O(m * n) | O(m * n) |
 | [59](day-059/) | 2026-11-30 | Graphs | Word Ladder | O(N * L^2) | O(N * L) |
+| [60](day-060/) | 2026-12-01 | Graphs | Cheapest Flights Within K Stops | O(k * E) | O(n) |
