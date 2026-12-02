@@ -95,3 +95,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [58](day-058/) | 2026-11-29 | Graphs | Pacific Atlantic Water Flow | O(m * n) | O(m * n) |
 | [59](day-059/) | 2026-11-30 | Graphs | Word Ladder | O(N * L^2) | O(N * L) |
 | [60](day-060/) | 2026-12-01 | Graphs | Cheapest Flights Within K Stops | O(k * E) | O(n) |
+| [61](day-061/) | 2026-12-02 | Graphs | Surrounded Regions | O(m * n) | O(m * n) |
