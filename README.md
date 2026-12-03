@@ -96,3 +96,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [59](day-059/) | 2026-11-30 | Graphs | Word Ladder | O(N * L^2) | O(N * L) |
 | [60](day-060/) | 2026-12-01 | Graphs | Cheapest Flights Within K Stops | O(k * E) | O(n) |
 | [61](day-061/) | 2026-12-02 | Graphs | Surrounded Regions | O(m * n) | O(m * n) |
+| [62](day-062/) | 2026-12-03 | Graphs | Number of Provinces | O(n^2) | O(n) |
