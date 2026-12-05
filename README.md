@@ -98,3 +98,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [61](day-061/) | 2026-12-02 | Graphs | Surrounded Regions | O(m * n) | O(m * n) |
 | [62](day-062/) | 2026-12-03 | Graphs | Number of Provinces | O(n^2) | O(n) |
 | [63](day-063/) | 2026-12-04 | Dynamic Programming | Climbing Stairs | O(n) | O(1) |
+| [64](day-064/) | 2026-12-05 | Dynamic Programming | House Robber | O(n) | O(1) |
