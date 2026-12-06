@@ -99,3 +99,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [62](day-062/) | 2026-12-03 | Graphs | Number of Provinces | O(n^2) | O(n) |
 | [63](day-063/) | 2026-12-04 | Dynamic Programming | Climbing Stairs | O(n) | O(1) |
 | [64](day-064/) | 2026-12-05 | Dynamic Programming | House Robber | O(n) | O(1) |
+| [65](day-065/) | 2026-12-06 | Dynamic Programming | Longest Increasing Subsequence | O(n^2) | O(n) |
