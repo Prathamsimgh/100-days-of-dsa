@@ -100,3 +100,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [63](day-063/) | 2026-12-04 | Dynamic Programming | Climbing Stairs | O(n) | O(1) |
 | [64](day-064/) | 2026-12-05 | Dynamic Programming | House Robber | O(n) | O(1) |
 | [65](day-065/) | 2026-12-06 | Dynamic Programming | Longest Increasing Subsequence | O(n^2) | O(n) |
+| [66](day-066/) | 2026-12-07 | Dynamic Programming | Coin Change | O(amount · k) | O(amount) |
