@@ -103,3 +103,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [66](day-066/) | 2026-12-07 | Dynamic Programming | Coin Change | O(amount · k) | O(amount) |
 | [67](day-067/) | 2026-12-08 | Dynamic Programming | Longest Common Subsequence | O(m × n) | O(m × n) |
 | [68](day-068/) | 2026-12-09 | Dynamic Programming | Word Break | O(n · L) | O(n) |
+| [69](day-069/) | 2026-12-10 | Dynamic Programming | Decode Ways | O(n) | O(1) |
