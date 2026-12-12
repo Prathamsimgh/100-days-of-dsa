@@ -105,3 +105,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [68](day-068/) | 2026-12-09 | Dynamic Programming | Word Break | O(n · L) | O(n) |
 | [69](day-069/) | 2026-12-10 | Dynamic Programming | Decode Ways | O(n) | O(1) |
 | [70](day-070/) | 2026-12-11 | Dynamic Programming | Edit Distance | O(m * n) | O(min(m, n)) |
+| [71](day-071/) | 2026-12-12 | Dynamic Programming | Partition Equal Subset Sum | O(n * target) | O(target) |
