@@ -108,3 +108,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [71](day-071/) | 2026-12-12 | Dynamic Programming | Partition Equal Subset Sum | O(n * target) | O(target) |
 | [72](day-072/) | 2026-12-13 | Dynamic Programming | Unique Paths | O(m * n) | O(n) |
 | [73](day-073/) | 2026-12-14 | Dynamic Programming | Minimum Path Sum | O(m * n) | O(n) |
+| [74](day-074/) | 2026-12-15 | Dynamic Programming | Target Sum | O(n * need) | O(need) |
