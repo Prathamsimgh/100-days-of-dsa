@@ -109,3 +109,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [72](day-072/) | 2026-12-13 | Dynamic Programming | Unique Paths | O(m * n) | O(n) |
 | [73](day-073/) | 2026-12-14 | Dynamic Programming | Minimum Path Sum | O(m * n) | O(n) |
 | [74](day-074/) | 2026-12-15 | Dynamic Programming | Target Sum | O(n * need) | O(need) |
+| [75](day-075/) | 2026-12-16 | Greedy | Jump Game | O(n) | O(1) |
