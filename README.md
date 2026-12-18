@@ -111,3 +111,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [74](day-074/) | 2026-12-15 | Dynamic Programming | Target Sum | O(n * need) | O(need) |
 | [75](day-075/) | 2026-12-16 | Greedy | Jump Game | O(n) | O(1) |
 | [76](day-076/) | 2026-12-17 | Greedy | Gas Station | O(n) | O(1) |
+| [77](day-077/) | 2026-12-18 | Greedy | Non-overlapping Intervals | O(n log n) | O(n) |
