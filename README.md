@@ -113,3 +113,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [76](day-076/) | 2026-12-17 | Greedy | Gas Station | O(n) | O(1) |
 | [77](day-077/) | 2026-12-18 | Greedy | Non-overlapping Intervals | O(n log n) | O(n) |
 | [78](day-078/) | 2026-12-19 | Greedy | Partition Labels | O(n) | O(1) |
+| [79](day-079/) | 2026-12-20 | Greedy | Minimum Number of Arrows to Burst Balloons | O(n log n) | O(n) |
