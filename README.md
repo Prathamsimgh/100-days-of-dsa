@@ -117,3 +117,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [80](day-080/) | 2026-12-21 | Greedy | Candy | O(n) | O(n) |
 | [81](day-081/) | 2026-12-22 | Backtracking | Subsets | O(n * 2^n) | O(n) |
 | [82](day-082/) | 2026-12-23 | Backtracking | Permutations | O(n * n!) | O(n) |
+| [83](day-083/) | 2026-12-24 | Backtracking | Combination Sum | O(n^(target/min)) | O(target/min) |
