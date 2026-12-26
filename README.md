@@ -119,3 +119,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [82](day-082/) | 2026-12-23 | Backtracking | Permutations | O(n * n!) | O(n) |
 | [83](day-083/) | 2026-12-24 | Backtracking | Combination Sum | O(n^(target/min)) | O(target/min) |
 | [84](day-084/) | 2026-12-25 | Backtracking | Word Search | O(m * n * 3^L) | O(L) |
+| [85](day-085/) | 2026-12-26 | Backtracking | N-Queens | O(n!) | O(n) |
