@@ -121,3 +121,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [84](day-084/) | 2026-12-25 | Backtracking | Word Search | O(m * n * 3^L) | O(L) |
 | [85](day-085/) | 2026-12-26 | Backtracking | N-Queens | O(n!) | O(n) |
 | [86](day-086/) | 2026-12-27 | Backtracking | Generate Parentheses | O(Cn * n) | O(n) |
+| [87](day-087/) | 2026-12-28 | Bit Manipulation | Single Number | O(n) | O(1) |
