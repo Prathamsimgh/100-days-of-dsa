@@ -123,3 +123,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [86](day-086/) | 2026-12-27 | Backtracking | Generate Parentheses | O(Cn * n) | O(n) |
 | [87](day-087/) | 2026-12-28 | Bit Manipulation | Single Number | O(n) | O(1) |
 | [88](day-088/) | 2026-12-29 | Bit Manipulation | Missing Number | O(n) | O(1) |
+| [89](day-089/) | 2026-12-30 | Bit Manipulation | Counting Bits | O(n) | O(n) |
