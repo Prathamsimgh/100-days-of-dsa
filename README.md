@@ -125,3 +125,4 @@ Full topic schedule: [SCHEDULE.md](SCHEDULE.md)
 | [88](day-088/) | 2026-12-29 | Bit Manipulation | Missing Number | O(n) | O(1) |
 | [89](day-089/) | 2026-12-30 | Bit Manipulation | Counting Bits | O(n) | O(n) |
 | [90](day-090/) | 2026-12-31 | Bit Manipulation | Reverse Bits | O(1) | O(1) |
+| [91](day-091/) | 2027-01-01 | Bit Manipulation & Math | Pow(x, n) | O(log n) | O(1) |
